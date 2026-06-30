@@ -1,0 +1,14 @@
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/bin/Debug/net10.0/codeline
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/bin/Debug/net10.0/codeline.deps.json
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/bin/Debug/net10.0/codeline.runtimeconfig.json
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/bin/Debug/net10.0/codeline.dll
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/bin/Debug/net10.0/codeline.pdb
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.AssemblyInfoInputs.cache
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.AssemblyInfo.cs
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.csproj.CoreCompileInputs.cache
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.dll
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/refint/codeline.dll
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.pdb
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/codeline.genruntimeconfig.cache
+/Users/shamsal.ghusaini/RiderProjects/ConsoleApp1/codeline/obj/Debug/net10.0/ref/codeline.dll
